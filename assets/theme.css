@@ -186,7 +186,6 @@ body.menu-open{overflow:hidden}
 .meal__buy{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:4px}
 .meal__price{font-size:20px;font-weight:620;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 .meal__price small{font-size:13px;font-weight:500;color:var(--c-ink-2);margin-right:4px}
-.meal--off .meal__media img{filter:grayscale(.55) brightness(.82)}
 .meal__off{font-size:14px;color:var(--c-ink-2)}
 .meal__placeholder{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;background:radial-gradient(circle at 30% 20%,#3a4626,#283219 70%);color:var(--c-paper)}
 .meal__placeholder span{font-family:var(--f-serif);font-style:italic;font-size:clamp(26px,3vw,34px);line-height:1.05;max-width:12ch}
